@@ -2,32 +2,32 @@
 
 A curated selection of today’s 7 posts across my blogs. Skim the summaries, click to read in full.
 
-### [Why Feeding Birds in Winter Helps, and What Can Go Wrong](https://petcareinspo.blogspot.com/2026/11/why-feeding-birds-in-winter-helps-and.html) — _Petcareinspo_
-It's a frosty morning, the lawn is white, and a handful of sparrows and tits are hopping around your empty feeder. You want to help, but you've also heard that feeding birds can spread disease or do more harm than good. Both things are true, and the difference comes down to a few simple habits. T…
+### [Christmas Foods and Medications Dangerous for Pets](https://petcareinspo.blogspot.com/2026/11/christmas-foods-and-medications.html) — _Petcareinspo_
+Key points Chocolate, xylitol sweets, grapes, raisins, onions, garlic and over-the-counter medicines are the main festive poisons to keep out of paws' reach. A Rover survey found 63% of US owners say their pet has eaten holiday food it shouldn't, and 43% needed emergency vet care over the season.…
 
 
-### [What Happens If You Overstay a Schengen Visa? A Dated Example](https://nomadvibesboard.blogspot.com/2026/11/what-happens-if-you-overstay-schengen.html) — _Nomadvibesboard_
-Key points Overstaying means being in Schengen on day 91 of any rolling 180-day window, which can bring a leave order, an entry ban and trouble with later visa applications. Portugal issued 18,245 leave orders in 2025 but recorded only 825 departures, yet patchy enforcement does not erase your ow…
+### [Flight Cancelled? Your Refund Rights in 2026 and How to Claim](https://nomadvibesboard.blogspot.com/2026/11/flight-cancelled-your-refund-rights-in.html) — _Nomadvibesboard_
+Key points If an airline cancels your flight and you decide not to travel, you are owed a full refund under US federal rules, whatever caused the cancellation. Refunds are due within 7 days for card payments and 20 days for other methods, but accepting a voucher or miles can cost you the cash opt…
 
 
-### [Is It Safe to Paste a Private Key Into a Website? No](https://cryptoradarboard.blogspot.com/2026/11/is-it-safe-to-paste-private-key-into.html) — _Cryptoradarboard_
-Key points Anyone who holds your private key can move everything it controls, and no website or support team can reverse that. Pump.fun's web sign-in with Phantom, Solflare and Ledger stops on November 30 at 15:00 UTC, and its guide asks users to paste a key. You can skip the paste: send funds to…
+### [Can South Koreans Buy New Crypto Tokens Again? Not Yet](https://cryptoradarboard.blogspot.com/2026/11/can-south-koreans-buy-new-crypto-tokens.html) — _Cryptoradarboard_
+Key points Not yet: South Korea's 2017 ban on domestic token sales still stands, because the new Digital Asset Act is only a draft heading to the National Assembly. If the draft passes, a project would have to file a whitepaper with the regulator and disclose its risks and its spending plan befor…
 
 
-### [How to Save Nest Camera Videos Before the 2027 Shutdown](https://techtrendspins.blogspot.com/2026/11/how-to-save-nest-camera-videos-before.html) — _Techtrendspins_
-Key points Saved clips are the one thing that does not move on its own: use "Download all" on the Nest website before January 25, 2027. Unmigrated Nest accounts face data deletion starting March 25, 2027, so link your Google Account well before then. Google Assistant leaves Nest speakers and disp…
+### [How to Limit AI Content on Pinterest for Teens](https://techtrendspins.blogspot.com/2026/11/how-to-limit-ai-content-on-pinterest.html) — _Techtrendspins_
+Key points Pinterest's new parental control lets parents adjust how much AI-generated content their teen sees, and it sits on the redesigned Parental Controls page. Pinterest says AI content can still slip through even with its 2025 AI-modified content limits on, so treat the filter as a reducer,…
 
 
-### [Does Marinade Kill Bacteria on Raw Poultry? Why It Doesn't](https://healthyeatsboard.blogspot.com/2026/11/does-marinade-kill-bacteria-on-raw.html) — _Healthyeatsboard_
-Key points Acidic marinades such as citrus, vinegar, wine and buttermilk do not make raw turkey safe, because the meat's own chemistry resists the acid. Raw turkey is only safe once the thickest part of the breast and the innermost part of the thigh reach 165°F on a thermometer. Treat any marinad…
+### [How to Make Layered Salad Meal Prep for Winter Lunches](https://healthyeatsboard.blogspot.com/2026/11/how-to-make-layered-salad-meal-prep-for.html) — _Healthyeatsboard_
+Key points Pack a layered salad with the heartiest, most absorbent ingredients at the bottom, hardy leaves above them, and crunch and dressing kept apart. Niki Segnit's 1-2-3-4-5 checklist works as a shopping list: one watery leaf, two filling items, three crunches, four tastes, five plants. Shak…
 
 
-### [Is It Too Late to Start Strength Training at 70? No](https://fitnesshomejournal.blogspot.com/2026/11/is-it-too-late-to-start-strength.html) — _Fitnesshomejournal_
-Key points Judy Hilton started lifting at 74 and deadlifted 132 lbs at 78, after starting with box squats, step-ups and bird dogs. Barrie Zucal began powerlifting at 70, won her Maryland state age group within a few years, and now trains just two days a week at 80. Start with two short, easy full…
+### [How to Build Muscle and Lose Fat at Once: A Weekly Plan](https://fitnesshomejournal.blogspot.com/2026/11/how-to-build-muscle-and-lose-fat-at.html) — _Fitnesshomejournal_
+Key points Lift at least three times a week with loads heavy enough to challenge you; this is the non-negotiable core of recomposition. Aim for a slight calorie deficit of 250 to 500 calories at most, with protein high enough to protect the muscle you have. A steady scale weight can hide real cha…
 
 
-### [Is Solar for All Still Available? Where the Program Stands](https://greenplanetpins.blogspot.com/2026/11/is-solar-for-all-still-available-where.html) — _Greenplanetpins_
-Key points Solar for All has not been cancelled in court, but the EPA has not resumed paying grants, so no household can count on its money today. The program was a $7 billion pot split among states, local governments, territories, tribes and nonprofits, so help reaches homes through those groups…
+### [Insulation Behind Goboard in a Bathroom: Foam Board or Batt?](https://greenplanetpins.blogspot.com/2026/11/insulation-behind-goboard-in-bathroom.html) — _Greenplanetpins_
+Key points On a thin furred-out wall, rigid foil-faced foam board fits better than a batt, which needs a deeper cavity to work as intended. Batts exposed to moving air lose R-value to wind-washing, so any gap beside insulation should be sealed off or kept deliberately clear and ventilated. Foil-f…
 
 
 
