@@ -2,32 +2,32 @@
 
 A curated selection of today’s 7 posts across my blogs. Skim the summaries, click to read in full.
 
-### [Are Dogs Carnivores or Omnivores? Neither, Strictly Speaking](https://petcareinspo.blogspot.com/2026/12/are-dogs-carnivores-or-omnivores.html) — _Petcareinspo_
-Key points Dogs are facultative carnivores: a meat-eating ancestry, but a body that digests a much wider range of foods, plants included. Cats are obligate carnivores and need nutrients found naturally only in animal tissue, so a dog's food is not a safe swap for a cat's. A food that sounds natur…
+### [Why Does My Dog Like Some Strangers More Than Others?](https://petcareinspo.blogspot.com/2026/12/why-does-my-dog-like-some-strangers.html) — _Petcareinspo_
+Key points Dogs size up visitors through scent, movement, appearance and voice, so a favourite guest usually scores well on several clues at once. A nervous visitor can give off stress scent and stiff, jerky movements, and both may make a dog more cautious around that person. For a wary dog, calm…
 
 
-### [Hotel Booking Doesn't Exist? What to Do the Same Night](https://nomadvibesboard.blogspot.com/2026/12/hotel-booking-doesnt-exist-what-to-do.html) — _Nomadvibesboard_
-Key points Stop paying the host, message the platform in writing, and photograph the address and door before you book any backup room. In the Bucharest case a last-minute hotel cost about four times the original rental, so keep spare credit limit for the night you arrive. A refund can take from 2…
+### [How to Get to Hokkaido From the US: Nonstop SFO–Sapporo Guide](https://nomadvibesboard.blogspot.com/2026/12/how-to-get-to-hokkaido-from-us-nonstop.html) — _Nomadvibesboard_
+Key points United's nonstop San Francisco–Sapporo flight runs Wednesdays, Fridays and Sundays outbound from December 11, 2026, with final flights March 26–27. Nonstop fares on peak January and February dates run $2,300–$2,500+, while connecting itineraries can still come in under $900. Business h…
 
 
-### [What to Do About the Ledger Taproot Flaw: Who Is Exposed](https://cryptoradarboard.blogspot.com/2026/12/what-to-do-about-ledger-taproot-flaw.html) — _Cryptoradarboard_
-Key points Only Taproot (bc1p) accounts that have sent bitcoin using a Ledger Bitcoin app older than 2.6.0 are in the group Ledger says is at risk. Moving funds to the next address in the same Taproot account is not enough; Ledger says use a different account or a bc1q address. Ledger says recove…
+### [Is Crypto Staking a Security? What the Coinbase Ruling Says](https://cryptoradarboard.blogspot.com/2026/12/is-crypto-staking-security-what.html) — _Cryptoradarboard_
+Key points A Washington judge ruled that Coinbase's staking service is not a securities offering under state law, ending a dispute that lasted about 3.5 years. The ruling covers one company's service under Washington law; it does not make staking legally settled everywhere or free of risk for hol…
 
 
-### [Does MyQ Use Your Camera Footage for AI? What the New Terms Say](https://techtrendspins.blogspot.com/2026/12/does-myq-use-your-camera-footage-for-ai.html) — _Techtrendspins_
-Key points Under the revised terms, Chamberlain trains AI on your MyQ video only if you opt in, and you can change that choice at any time. You can switch off video search, event descriptions and the other Video AI Processing Features whenever you like. Chamberlain still holds a broad license to …
+### [Best Android Auto Apps for Music and Podcasts, Beyond Spotify](https://techtrendspins.blogspot.com/2026/12/best-android-auto-apps-for-music-and.html) — _Techtrendspins_
+Key points Pocket Casts is the podcast pick, World Radios the free-radio pick, and the free tier of Pocket Casts covers daily listening for most people. Spotify works in Android Auto even on the free plan, but offline playback needs a subscription, which matters on roads with patchy signal. Set A…
 
 
-### [Is Toxaway Tea Safe After the Salmonella Recall?](https://healthyeatsboard.blogspot.com/2026/12/is-toxaway-tea-safe-after-salmonella.html) — _Healthyeatsboard_
-Key points Toxaway Tea is not safe to drink if the bottle carries batch number 261502 on a sticker; discard it and do not finish it. Both the 6-ounce and 3-ounce bottles are recalled, and wholesale resale means bottles may sit in states beyond the seven listed. No illnesses are reported so far. I…
+### [How Long Does Cooked Pasta Last in the Fridge or Freezer?](https://healthyeatsboard.blogspot.com/2026/12/how-long-does-cooked-pasta-last-in.html) — _Healthyeatsboard_
+You cooked too much pasta again, or you made a big batch on purpose for the week's lunches. Now there's a tub in the fridge and you're wondering if day four is pushing it. Here's the short answer: plain cooked pasta keeps 3 to 5 days in the fridge, and sauced pasta about 3 to 4 days . Frozen, it'…
 
 
-### [What Stretches to Do Before a Cold-Weather Workout](https://fitnesshomejournal.blogspot.com/2026/12/what-stretches-to-do-before-cold.html) — _Fitnesshomejournal_
-Key points Physiotherapists favour dynamic stretches before cold-weather training: active moves that take your joints through their full range of motion. Even a bare-minimum five-minute routine of leg swings, glute stretches and hip circles beats going from cold and stiff straight to full effort.…
+### [Can Resistance Bands Build Muscle at Home? Yes, With a Plan](https://fitnesshomejournal.blogspot.com/2026/12/can-resistance-bands-build-muscle-at.html) — _Fitnesshomejournal_
+Key points Bands can support muscle-building at home, but a Men's Health coach is clear that they will not make you hugely muscular on their own. Progress bands like any weights: keep the band tight, move steadily, then add reps, rounds, tension or a slower tempo as the work gets easy. Start with…
 
 
-### [Dishwasher vs Hand Washing: 4 Methods Compared on Water and Cost](https://greenplanetpins.blogspot.com/2026/12/dishwasher-vs-hand-washing-4-methods.html) — _Greenplanetpins_
-You've got a sink full of plates, a dishwasher you may or may not trust, and a water bill and energy bill that both seem to keep climbing. You want to know which way of washing up actually costs less per load, not which one feels virtuous. Short answer: a full dishwasher on its eco programme uses…
+### [Is Geothermal Heating Worth It for Homes? Credits and Costs](https://greenplanetpins.blogspot.com/2026/12/is-geothermal-heating-worth-it-for.html) — _Greenplanetpins_
+Key points Federal tax credits run through 2034 for commercial geothermal, but the ones for homeowners expired after the 2025 law, so a buyer pays more upfront. In Framingham, households leaving heating oil saved about $29 a month; those leaving gas paid nearly $13 more, though they gained air co…
 
 
 
