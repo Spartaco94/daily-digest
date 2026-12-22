@@ -2,32 +2,32 @@
 
 A curated selection of today’s 7 posts across my blogs. Skim the summaries, click to read in full.
 
-### [Do Dogs Like Being Hugged? What Most Dogs Really Feel](https://petcareinspo.blogspot.com/2026/12/do-dogs-like-being-hugged-what-most.html) — _Petcareinspo_
-Key points Most dogs find a human hug stressful because the restraint feels unnatural, though a few learn to tolerate or enjoy one with a trusted person. In a 2024 video study of hugged dogs, blinking appeared in 81.25% of them and head-turning or avoiding eye contact in 68.25%. Let your dog choo…
+### [What Do High Liver Enzymes Mean in Dogs? Signs and Next Steps](https://petcareinspo.blogspot.com/2026/12/what-do-high-liver-enzymes-mean-in-dogs.html) — _Petcareinspo_
+Key points A raised liver enzyme on bloodwork is a clue, not a diagnosis, and many causes have nothing to do with a failing liver. Yellow gums or skin, bruising, a swollen belly or odd behaviour alongside raised enzymes means a vet visit now, not a recheck later. If your dog seems well, your vet …
 
 
-### [Aruba's New Entry Form (TRIP Aruba): What to Do Before You Fly](https://nomadvibesboard.blogspot.com/2026/12/arubas-new-entry-form-trip-aruba-what.html) — _Nomadvibesboard_
-Key points Aruba replaced its ED Card with TRIP Aruba, and everyone arriving on or after January 8, 2027 needs an approved authorization before boarding. The official fee is $20 USD per eligible adult arriving by air, and it covers multiple visits for 1 full year if your passport stays the same. …
+### [How to Fly to Seville From the US: Routes, Costs, Entry Rules](https://nomadvibesboard.blogspot.com/2026/12/how-to-fly-to-seville-from-us-routes.html) — _Nomadvibesboard_
+Key points There is no announced US nonstop to Seville; Air Canada's Montreal service, starting September 8, 2027, is the first from North America. Air Canada's Montreal flight lands in Seville at 9:30 AM, so plan how you will cover the hours before check-in. A sit-down tapa averages about $5 and…
 
 
-### [Custodial or Non-Custodial Wallet? 3 Custody Models Compared](https://cryptoradarboard.blogspot.com/2026/12/custodial-or-non-custodial-wallet-3.html) — _Cryptoradarboard_
-You own some Bitcoin or Ethereum. Right now it sits either in an app account you open with an email and password, or in a wallet where you once wrote down 12 or 24 words. You keep hearing "not your keys, not your coins" and you want to know whether to move it, and where. The short answer: a custo…
+### [What Does an Old Bitcoin Wallet Moving Mean? Not a Sale](https://cryptoradarboard.blogspot.com/2026/12/what-does-old-bitcoin-wallet-moving.html) — _Cryptoradarboard_
+Key points A dormant bitcoin address sending coins to a new address proves a transfer happened, not that anyone sold anything. In the latest four-address case, onchain data shows the moves but not who owns them, why they moved, or whether any coin was sold. If a tiny unexpected deposit arrives wi…
 
 
-### [How to Dictate Text With Claude: Quick Write Verdict](https://techtrendspins.blogspot.com/2026/12/how-to-dictate-text-with-claude-quick.html) — _Techtrendspins_
-Key points Turn on quick write in the Claude desktop app, click any text box, hold the shortcut and talk; it works on Windows, Mac and Linux. Dictation is available on Free, Pro, Max and Ultra plans, so you can test it without paying anything. Audio isn't stored, but requests and cleaned-up dicta…
+### [How to Transfer Data to a New Phone Without Losing Anything](https://techtrendspins.blogspot.com/2026/12/how-to-transfer-data-to-new-phone.html) — _Techtrendspins_
+Your new phone is in its box and your old one holds years of photos, chats and the login codes you use every day. You want everything moved once, and you don't want to discover three weeks later that a chat history or an authenticator app stayed behind. Short answer: use the built-in transfer too…
 
 
-### [Is Rize of Hope Chocolate Safe to Eat? Recalled Lots Listed](https://healthyeatsboard.blogspot.com/2026/12/is-rize-of-hope-chocolate-safe-to-eat.html) — _Healthyeatsboard_
-Key points Only six lots of 80 g Rize of Hope bars are recalled, and the lot code on the inside flap tells you whether yours is one of them. The risk is undeclared milk, so anyone with a milk allergy or severe sensitivity should not eat a matching bar. If you have a matching bar, don't eat it. Bi…
+### [Christmas Side Dishes to Make Ahead: A Simple Prep Plan](https://healthyeatsboard.blogspot.com/2026/12/christmas-side-dishes-to-make-ahead.html) — _Healthyeatsboard_
+Key points The artichoke casserole can be assembled up to a day ahead, then baked covered at 375°F for 35 minutes and uncovered for 10 to 15 more. Mashed sweet potatoes reheat well and beets can be roasted a day ahead, so both free up your stove and oven on Christmas Day. Refrigerate casserole le…
 
 
-### [Best Exercises to Strengthen Knees for Running: Poliquin Step-Up](https://fitnesshomejournal.blogspot.com/2026/12/best-exercises-to-strengthen-knees-for.html) — _Fitnesshomejournal_
-Key points The Poliquin step-up uses a sloped surface to shift work to the lower quads, and it is done for 12-15 reps with the knee tracking over the middle toes. Start with a two-inch slope; on flat ground the move still works, but it shifts toward the glutes and hips instead of the knee and qua…
+### [How Many Steps a Day and How Fast Should I Walk?](https://fitnesshomejournal.blogspot.com/2026/12/how-many-steps-day-and-how-fast-should.html) — _Fitnesshomejournal_
+Key points Aim for roughly 7,000 steps a day, and make some of them brisk: pace appears to add benefit beyond the count itself. In the British Journal of Sports Medicine study, 7,500 to 10,000 daily steps at about 100 steps a minute showed a 43% lower risk of death. Add brisk bursts inside walks …
 
 
-### [Do Data Centers Raise Your Electric Bill? How to Check Yours](https://greenplanetpins.blogspot.com/2026/12/do-data-centers-raise-your-electric.html) — _Greenplanetpins_
-Key points Georgia's regulators voted unanimously to make data centers and other large users pay the extra fuel costs they cause, not ordinary households. Louisiana approved seven new gas plants for one Meta data center; Sierra Club says customers could still be charged for plants and fuel. A mil…
+### [Does Global Warming Mean More Snow? Heavy Storms, Less Winter](https://greenplanetpins.blogspot.com/2026/12/does-global-warming-mean-more-snow.html) — _Greenplanetpins_
+Key points Warmer air holds more moisture, so cold-enough storms can drop heavier snow even while average snowfall shrinks. The planet is about 1.5 degrees Celsius (2.7 degrees Fahrenheit) warmer than a century ago, and winters are already several weeks shorter. Plan for both extremes: one heavy-…
 
 
 
