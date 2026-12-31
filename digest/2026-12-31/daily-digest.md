@@ -2,32 +2,32 @@
 
 A curated selection of today’s 7 posts across my blogs. Skim the summaries, click to read in full.
 
-### [Do Dogs Remember Their Mother After Being Separated?](https://petcareinspo.blogspot.com/2026/12/do-dogs-remember-their-mother-after.html) — _Petcareinspo_
-Key points Nobody can prove a dog knows its mother years later, but dogs do use scent to remember what happened and where, so familiar places may ring a bell. A birth-home visit is more likely to bring excitement or stress than grief, so judge it by your dog's body language, not by guessing at fe…
+### [Can Feral Cats Control Rats at Home? How Placement Works](https://petcareinspo.blogspot.com/2026/12/can-feral-cats-control-rats-at-home-how.html) — _Petcareinspo_
+Key points Unsocialized cats can work as rat hunters, but placement is a lifelong adoption, not a pest-control service you can return. Shelter behaviour experts look for cats that are prey motivated and suited to outdoor life, rather than forcing a cat outside. Plan for vaccines, food, water and …
 
 
-### [What to Do if Your Flight Is Cancelled by a Storm](https://nomadvibesboard.blogspot.com/2026/12/what-to-do-if-your-flight-is-cancelled.html) — _Nomadvibesboard_
-Key points After a storm cancellation, find your airline's waiver first: it lets you rebook without paying a fare difference, but only inside its own window. Waiver windows differ: in the Christmas Eve storm some required rebooking by Dec. 27 and others by Dec. 30, so read the exact dates. Airlin…
+### [Kenya Safety for Long-Term Travel: Reading the UK Advice](https://nomadvibesboard.blogspot.com/2026/12/kenya-safety-for-long-term-travel.html) — _Nomadvibesboard_
+Key points The FCDO's warnings for Kenya apply to named areas near the Somalia border and the northern east coast, not to the whole country. Your travel insurance could be invalidated if you travel against FCDO advice, so route planning is also a cover question. Check the FCDO page, your entry ru…
 
 
-### [Why a Tokenized Stock Price Differs From the Share Price](https://cryptoradarboard.blogspot.com/2026/12/why-tokenized-stock-price-differs-from.html) — _Cryptoradarboard_
-Key points A token can legitimately cost more than one share, because some issuers reinvest dividends into the token, so it represents a growing number of shares. Swap quotes come from competing third parties, and the gap widens outside U.S. market hours, with larger trades and thin liquidity. Th…
+### [Is My Crypto Safe After Exchange Hacks? What to Check Now](https://cryptoradarboard.blogspot.com/2026/12/is-my-crypto-safe-after-exchange-hacks.html) — _Cryptoradarboard_
+Key points Both exchanges say customers lost nothing, so your biggest risk is usually your own login, device and the people impersonating your contacts. North Korean hackers used fake video calls to push malware, and files from more than 1,400 victims were stolen. Hackers may test with small with…
 
 
-### [Why Is Claude Refusing Math Questions? Opus 5.6 Explained](https://techtrendspins.blogspot.com/2026/12/why-is-claude-refusing-math-questions.html) — _Techtrendspins_
-Key points Claude refuses math because Opus 5.6 and Sonnet 5.6 carry new safeguards aimed at cryptography, and the filter catches far more than that. Opus 5.5 and Sonnet 5.5 remain available with their old safeguards unchanged, so switching models is the quickest fix if a question gets blocked. A…
+### [How to Turn Off ChatGPT Memory and Personalized Ads](https://techtrendspins.blogspot.com/2026/12/how-to-turn-off-chatgpt-memory-and.html) — _Techtrendspins_
+Key points Memory is under Settings > Personalization > Memory, and ads are under Settings > Ads controls > Personalize ads. They are two separate switches. Switching ChatGPT memory off does not delete your chats, and turning it back on may let chats from the break sync into memory. Claude offers…
 
 
-### [Is Raw Milk Safe to Drink? E. coli, Q Fever and Who's at Risk](https://healthyeatsboard.blogspot.com/2026/12/is-raw-milk-safe-to-drink-e-coli-q.html) — _Healthyeatsboard_
-Key points Clean-looking raw milk can still carry germs; two licensed Washington dairies recalled milk in December 2026. Infants, children, pregnant women, older adults and people with weakened immune systems face the greatest risk from raw milk. Check your fridge and freezer for recalled dates, …
+### [How to Make Overnight Oats With a Basic Ratio You Can Vary](https://healthyeatsboard.blogspot.com/2026/12/how-to-make-overnight-oats-with-basic.html) — _Healthyeatsboard_
+You want breakfast sorted before you're properly awake. You've seen overnight oats everywhere, but every recipe uses different amounts, and your last jar came out either soup or cement. You just need one ratio that works, then a few ways to tweak it. Here's the short answer. Mix 1 part rolled oat…
 
 
-### [Is It Too Late to Run in the Evening? Leave an Hour Before Bed](https://fitnesshomejournal.blogspot.com/2026/12/is-it-too-late-to-run-in-evening-leave.html) — _Fitnesshomejournal_
-Key points There is no clock time after which a run is too late; what matters is the gap between finishing and your own bedtime. Leave at least an hour between your run and bed, and use that time to walk, breathe slowly and eat a snack if the run was long or hard. Caffeine can linger for more tha…
+### [How to Start Strength Training as a Beginner: Week One Plan](https://fitnesshomejournal.blogspot.com/2026/12/how-to-start-strength-training-as.html) — _Fitnesshomejournal_
+Key points Do two sets of eight to 12 reps per exercise, rest 60-90 seconds, and pick a weight that makes the last two reps challenging with clean form. Lift on three non-consecutive days, fill the gaps with easy walks, and take one full rest day; the recovery days are part of the plan. Add a thi…
 
 
-### [How Thermostatic Radiator Valves Work and What the Numbers Mean](https://greenplanetpins.blogspot.com/2026/12/how-thermostatic-radiator-valves-work.html) — _Greenplanetpins_
-You've got radiators with numbered dials, usually 1 to 5 plus a snowflake or star. You're not sure what the numbers mean, whether turning one up heats a room faster, or why one radiator stays cold all winter. This explainer covers all three. The short answer: a thermostatic radiator valve (TRV) i…
+### [How Does El Niño Affect US Weather? What Changes at Home](https://greenplanetpins.blogspot.com/2026/12/how-does-el-nino-affect-us-weather-what.html) — _Greenplanetpins_
+Key points El Niño pushes the southern half of the US toward unusually wet weather and the Midwest and north-east toward mild, low-snow winters, though local results vary. A milder winter may cut heating needs for northern homes, but the same weather raises inland flood risk in the south, so a dr…
 
 
 
